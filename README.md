@@ -115,20 +115,10 @@ You can easily customize the skin by editing the `Clock.ini` file. Right-click t
     FontSizeDate=20
     FontSizeDay=22
     FontSizeStats=16
-# 🚀 My Other Platforms
-    🌳 Linktree Portfolio	linktr.ee/saeedxdie
-    🌍 Gravatar WorldWide Profile	gravatar.com/...
-    🤖 TSunGpt - 2	tsungpt2.vercel.app
-    🎵 Tsun	YOUTUBE DOWNLOADER
-    🕺 TikTok Video Downloader By TSun Studio	tsuntiktokdownloder.vercel.app
-    🕺 TikTok Video Downloader 2	tiktokdownloade.vercel.app
-    🕺 TikTok Video Downloader 3	tiktokdownloder.vercel.app
-    📘 Facebook video downloader	facebookvideodownloader2.vercel.app
 
 Export to Sheets
 ❤️ Credits
-### Made With 🫀 By 〆༯𝙎คAEED✘🫀
-### All Credits To °【〆༯𝙎ค૯𝙀𝘿】✘,【.ISHU.】
+### All Credits To TSun
 ## 📜 License
 This project is licensed under the Creative Commons BY-SAEED 4.0 License.
 See the LICENSE.md file for details.
